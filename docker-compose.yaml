@@ -169,4 +169,5 @@ services:
 
 networks:
   robot-shop:
+  ##this is the default network, but we need to specify it to set the name of the network for the healthchecks
 
